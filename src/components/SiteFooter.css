@@ -1,0 +1,33 @@
+.site-footer {
+  display: flex;
+  min-height: 100px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 7.2%;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: 0.72rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer__wordmark {
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+
+.site-footer__top {
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .site-footer {
+    flex-wrap: wrap;
+    padding: 1.5rem 6%;
+  }
+}
